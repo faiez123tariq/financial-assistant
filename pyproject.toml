@@ -1,0 +1,26 @@
+[project]
+name = "financial-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Faiez Tariq", email = "faieztariq67@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "anthropic>=0.120.2",
+    "gradio>=6.22.0",
+    "httpx>=0.28.1",
+    "mcp[cli]>=2.0.0",
+    "numpy>=2.5.1",
+    "pandas>=3.0.5",
+    "python-dotenv>=1.2.2",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+financial-assistant = "financial_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
